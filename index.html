@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박채은 이력서</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; font-size: 13px; color: #111; background: #fff; }
+  .page { width: 210mm; height: 297mm; padding: 12mm 18mm 16mm; position: relative; overflow: hidden; page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .footer { position: absolute; bottom: 8mm; left: 18mm; right: 18mm; display: flex; justify-content: space-between; font-size: 9px; color: #999; }
+  .name { font-size: 40px; font-weight: 700; letter-spacing: -0.5px; }
+  .role { font-size: 16px; color: #555; margin: 4px 0 14px; }
+  .header { display: flex; justify-content: space-between; gap: 10mm; }
+  .header-text { flex: 1; }
+  .photo { width: 42mm; height: 50mm; background: #ddd; display: flex; align-items: center; justify-content: center; color: #888; font-size: 12px; flex-shrink: 0; }
+  .intro-block { margin-top: 0; }
+  .intro-block h3 { font-size: 13px; font-weight: 700; margin-bottom: 4px; color: #555; }
+  .intro-block p { font-size: 14px; line-height: 1.75; color: #222; margin-bottom: 6px; }
+  .intro-block .headline { font-size: 15px; font-weight: 700; color: #111; line-height: 1.5; }
+  .contact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 14px; margin: 14px 0 0; border-top: 1px solid #ddd; border-bottom: none; padding: 10px 0 0; font-size: 14px; }
+  .contact b { display: block; color: #888; font-weight: 600; font-size: 10px; margin-bottom: 2px; }
+  .section { margin-top: 12px; }
+  .section-title { display: flex; justify-content: space-between; align-items: baseline; font-size: 19px; font-weight: 700; border-bottom: 1px solid #ccc; padding-bottom: 5px; margin-bottom: 10px; }
+  .section-title span { font-size: 9px; color: #999; letter-spacing: 2px; font-weight: 600; }
+  .row { display: grid; grid-template-columns: 40mm 1fr; gap: 4px; margin-bottom: 6px; }
+  .period { color: #666; font-size: 14px; }
+  .org { font-weight: 700; font-size: 15px; }
+  .sub { color: #555; font-size: 14px; line-height: 1.6; }
+  .awards { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; font-size: 13px; line-height: 1.5; }
+  .awards div { white-space: nowrap; }
+  .awards .year { color: #666; margin-right: 6px; }
+  .stack-row { display: grid; grid-template-columns: 36mm 1fr; gap: 8px; margin-bottom: 10px; font-size: 14px; line-height: 1.7; }
+  .stack-row b { color: #888; font-size: 11px; letter-spacing: 0.5px; padding-top: 4px; }
+  .project-title { font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+  .project-meta { font-size: 12px; color: #666; margin-bottom: 10px; }
+  .project-desc { font-size: 13px; color: #333; line-height: 1.75; margin-bottom: 10px; }
+  .block { margin-bottom: 12px; }
+  .block h4 { font-size: 13px; font-weight: 700; color: #2563eb; margin-bottom: 4px; }
+  .block p, .block li { font-size: 13px; line-height: 1.75; color: #222; }
+  .block ul { padding-left: 16px; }
+  .block li { margin-bottom: 3px; }
+  .tag { font-size: 11px; color: #2563eb; margin-top: 6px; }
+  .page { border-bottom: 2px dashed #bbb; }
+  @media print { .page { border-bottom: none; } }
+</style>
+
+<style>
+  .pj { margin-bottom: 26px; }
+  .pj-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #ddd; padding-bottom: 4px; margin-bottom: 6px; }
+  .pj-title { font-size: 18px; font-weight: 700; color: #111; }
+  .pj-meta { font-size: 13.5px; color: #666; white-space: nowrap; margin-left: 10px; }
+  .pj-desc { font-size: 14.5px; color: #333; line-height: 1.65; margin-bottom: 4px; }
+  .pj-stack { font-size: 13.5px; color: #3b5b8a; margin-bottom: 5px; }
+  .pj ul { padding-left: 16px; font-size: 14.5px; line-height: 1.65; color: #222; }
+  .pj li { margin-bottom: 2px; }
+  .pj-sec { font-size: 12.5px; font-weight: 700; color: #444; margin: 6px 0 2px; }
+  .pj-users { font-size: 13.5px; color: #555; margin-bottom: 6px; line-height: 1.6; }
+  .pj-users b { color: #222; margin-right: 6px; }
+  .pj li, .pj-desc, .intro-block p, .sub { word-break: keep-all; text-wrap: pretty; }
+  .award-badge { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 3px; background: #f0f0f0; color: #555; font-size: 12px; font-weight: 600; vertical-align: 2px; }
+  .etc-row { display: grid; grid-template-columns: 34mm 1fr; gap: 4px 10px; margin-bottom: 11px; }
+  .etc-row .per { color: #666; font-size: 13.5px; padding-top: 2px; }
+  .etc-row .t { font-weight: 700; font-size: 15px; color: #111; }
+  .etc-row .d { font-size: 14px; color: #444; line-height: 1.6; }
+  .pr { color: #2563eb; font-size: 12.5px; text-decoration: underline; margin-left: 5px; white-space: nowrap; }
+  .career-row { display: grid; grid-template-columns: 40mm 1fr; gap: 4px 10px; margin-bottom: 12px; }
+  .career-row .per { color: #666; font-size: 14.5px; padding-top: 2px; }
+  .career-row .org { font-weight: 700; font-size: 15px; color: #111; }
+  .career-row .role { font-size: 14.5px; color: #444; }
+  .sec-title { font-size: 19px; font-weight: 700; border-bottom: 1px solid #ccc; padding-bottom: 4px; margin: 0 0 12px; display: flex; justify-content: space-between; align-items: baseline; }
+  .sec-title span { font-size: 10px; color: #999; letter-spacing: 1px; font-weight: 400; }
+</style>
+</head>
+<body>
+
+<!-- 1페이지 -->
+<div class="page">
+  <div class="header">
+    <div class="header-text">
+      <div class="name">박채은</div>
+      <div class="role">Product Manager · Service Planner</div>
+<div class="intro-block">
+      <p class="headline">운영 현장의 물음표를 찾아 개발과 운영을 잇는 PM, 박채은입니다.</p>
+      <p>서비스가 실제로 돌아가는 현장에서 사용자의 불편을 찾고, 해결 방향을 함께 만드는 PM을 목표로 합니다. 광탈페와 Expo에서는 교육청 행사 서비스의 인프라와 배포를 맡아, 운영 중 장애의 원인 구간을 찾아 개발팀에 근거와 함께 연결했습니다. 한전KDN 대회의 GridWitness에서는 PM으로 기능 설계부터 아두이노 측정까지 이끌어 장려상을 받았고, 발주콕에서는 팀장이자 PM으로 기능 설계를 도맡아 연합 해커톤 최우수상을 받았습니다.</p>
+    </div>
+    </div>
+  </div>
+
+  <div class="contact">
+    <div><b>이메일</b>s25026@gsm.hs.kr</div>
+    <div><b>GITHUB</b><a href="https://github.com/chaeeun-09" style="color:inherit">chaeeun-09</a></div>
+    <div><b>LINKEDIN</b>chaeeun-09</div>
+    <div><b>포트폴리오</b><a href="https://lowly-lung-e0a.notion.site/3f1ca4d05a7b804f8a4fd71dbf8524c4" style="color:inherit">Notion 포트폴리오</a></div>
+  </div>
+
+  <div class="section" style="margin-top:28px">
+    <div class="section-title">활동 · 리더십 <span>ACTIVITY</span></div>
+    <div class="row">
+      <div class="period">2025</div>
+      <div><div class="org">학생회 전공부 차장</div><div class="sub">1학년 학생회 전공부 차장으로 활동</div></div>
+    </div>
+    <div class="row">
+      <div class="period">2026 — 진행 중</div>
+      <div><div class="org">전교 부회장</div><div class="sub">행사 기획과 학생회 운영, 학생과 교직원 사이의 요구 조율</div></div>
+    </div>
+    <div class="row">
+      <div class="period">2026.06 — 2026.07</div>
+      <div><div class="org">교내 DevFest 개발자의 축제 운영</div><div class="sub">교내 개발자 행사 운영</div></div>
+    </div>
+    <div class="row">
+      <div class="period">2026.07 — 2026.09</div>
+      <div><div class="org">光탈페 예선·본선 운영</div><div class="sub">학생 재능 페스티벌 예선과 본선(2026.09.05) 현장 운영</div></div>
+    </div>
+    <div class="row">
+      <div class="period">2026.10</div>
+      <div><div class="org">일본 방문 국제교류</div><div class="sub">일본을 직접 방문해 현지 학생과 공동 연구, 지네 관찰과 추가 연구 방법 논의</div></div>
+    </div>
+    <div class="row">
+      <div class="period">2026.11.01</div>
+      <div><div class="org">2026 미래교육박람회 입장안내부스 운영</div><div class="sub">박람회 입장 안내 부스 운영</div></div>
+    </div>
+    <div class="row">
+      <div class="period">2026.12.02</div>
+      <div><div class="org">2026 소프트웨이브 EXPO 부스 운영</div><div class="sub">전시 부스 운영과 방문객 안내</div></div>
+    </div>
+  </div>
+
+<div class="section" style="margin-top:28px">
+    <div class="section-title">기술 스택 <span>STACK</span></div>
+        <div class="stack-row"><b>PLANNING</b><div>기능 흐름 설계 · 정보구조도(IA) · 기능명세서 · 화면 디자인 · 발표 자료</div></div>
+    <div class="stack-row"><b>INFRA</b><div>AWS · 온프레미스 · Docker · PM2 · GitHub Actions · Terraform · Cloudflare</div></div>
+    <div class="stack-row"><b>MONITORING</b><div>Grafana · Prometheus · Loki · Alloy</div></div>
+      </div>
+
+      <div class="footer"><span>박채은 — PM</span><span>01 / 04</span></div>
+</div>
+
+<div class="page">
+<div class="pj">
+  <div class="pj-head"><div class="pj-title">광탈페 — 광주학생탈렌트페스티벌 좌석 예약·심사 서비스</div><div class="pj-meta">DevOps · 2026.03 — 현재</div></div>
+  <div class="pj-desc">2026 光탈페 좌석 예약·심사 웹 서비스입니다. 전남광주통합특별시교육청·광주교육대학교·광주고등학생의회와 함께 2026.09.05 본선을 운영하며 인프라 구축과 배포를 맡았습니다.</div>
+  <div class="pj-stack">AWS (VPC, ALB, ECS Fargate, WAF, ElastiCache, Lambda, EventBridge) · Terraform · tfsec · GitHub Actions · Grafana · Prometheus · Cloudflare</div>
+  <ul>
+  <li>Terraform으로 AWS 인프라 전체를 코드화: VPC·퍼블릭/프라이빗 서브넷, ALB HTTPS·ACM, ECS Fargate, NAT·Bastion, ECR·S3·Route53 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/1">PR #1</a></li>
+  <li>tfsec 워크플로를 붙여 인프라 변경 PR마다 보안 스캔이 자동으로 돌도록 구성 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/1">PR #1</a></li>
+  <li>티켓 예매 트래픽에 대비해 WAF·ElastiCache Redis·ECS 오토스케일링(CPU 50%, 1~6개)을 적용하고 terraform import로 운영 리소스를 교체 없이 편입 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/6">PR #6</a></li>
+  <li>본선 당일 심사위원 필기 저장이 403으로 실패하던 원인을 WAF 본문 8KB 제한으로 찾아 해결하고, 서버 저장 한도를 4MB → 20MB로 올려 env로 조정 가능하게 변경 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/7">PR #7</a><a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-Server-V2/pull/254">PR #254</a></li>
+  <li>CD를 ECR → ECS 배포로 전환하고 환경변수는 Secrets Manager로 주입 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-Server-V2/pull/158">PR #158</a></li>
+  <li>Grafana·Prometheus 모니터링과 dev 환경 CD 파이프라인 구축 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-Server-V2/pull/143">PR #143</a></li>
+  <li>HTTPS 접속 장애 시 Cloudflare를 활용해 접속 경로를 처리</li>
+  <li>DAU 3,000명 이상, 누적 트래픽 73,000건 이상을 처리하며 행사 서비스를 안정적으로 운영</li>
+  <li>SMS 인증을 비동기로 개선해 응답 시간 829ms → 42ms (94.9% 단축)</li>
+  <li>S3에서 Cloudflare R2로 스토리지를 전환하고 기존 영상 457MB를 무손실로 이전</li>
+  <li>EventBridge와 Lambda로 Discord 알림을 구성해 이상 상황을 빠르게 공유</li>
+  </ul>
+</div>
+
+<div class="pj">
+  <div class="pj-head"><div class="pj-title">Expo — 교육 행사 운영 플랫폼</div><div class="pj-meta">DevOps · 2026.10</div></div>
+  <div class="pj-desc">광주광역시교육청에서 외주를 받아 진행한 교육 행사 운영 서비스입니다. 박람회·교사 연수 등에서 복잡한 사전 신청과 현장 참가자 확인 과정을 단순화해, 행사 준비부터 현장 운영까지 체계적으로 관리하도록 돕습니다.</div>
+  <div class="pj-stack">GitHub Actions · PM2 · Spring Cloud Gateway · Eureka · Prometheus · Grafana · Loki</div>
+  <ul>
+  <li>2026 미래교육 박람회 운영에서 마이크로서비스 10개를 교육원 서버에 PM2로 배포</li>
+  <li>10개 서비스에 자동 배포 워크플로 추가: 업로드 후 릴리스 전환 → PM2 재시작 → 헬스체크, 실패 시 이전 릴리스로 자동 롤백 <a class="pr" href="https://github.com/School-of-Company/Expo-Monitoring/pull/1">PR #1</a><a class="pr" href="https://github.com/School-of-Company/Expo-Gateway/pull/14">PR #14</a></li>
+  <li>새 서버로 이전하며 전 서비스를 main 머지 시에만 배포되도록 일괄 변경 <a class="pr" href="https://github.com/School-of-Company/Expo-Application-Server/pull/42">PR #42</a></li>
+  <li>Gateway 공개 경로를 메서드별 /auth로 좁혀 로그아웃 요청이 인증을 건너뛰던 문제 수정 <a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/22">PR #22</a></li>
+  <li>서비스 간 내부 호출 토큰과 JWT 공개키 전달 규약, 발급 스크립트를 정리 <a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/23">PR #23</a><a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/24">PR #24</a></li>
+  <li>Gateway 라우팅을 Eureka 서비스 이름에 맞추고 배포 전 테스트 실행 <a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/15">PR #15</a><a class="pr" href="https://github.com/School-of-Company/Expo-Form-Server/pull/46">PR #46</a></li>
+  <li>Prometheus·Grafana를 promtool 검증 후 배포하고, Grafana·Loki 로그로 장애 구간을 찾아 담당 팀에 전달 <a class="pr" href="https://github.com/School-of-Company/Expo-Monitoring/pull/1">PR #1</a></li>
+  </ul>
+</div>
+  <div class="footer"><span>박채은 — PM</span><span>02 / 04</span></div>
+</div>
+<div class="page">
+<div class="pj">
+  <div class="pj-head"><div class="pj-title">GridWitness — 배전 고장파형 AI 분석<span class="award-badge">한전KDN 장려상</span></div><div class="pj-meta">PM · 2026.10 — 2026.11</div></div>
+  <div class="pj-desc">한전KDN 대회에서 배전 설비(FRTU)의 고장파형을 AI로 분석하고, 사건 감지부터 원인 분석, 현장 대응, 보고까지 이어지는 웹 서비스를 기획·구현해 장려상을 받았습니다.</div>
+  <div class="pj-stack">React · TypeScript · Three.js · AI 분류 모델 · 공공데이터(한전 배전 정전통계) · Arduino</div>
+  <ul>
+  <li>PM으로 기능 설계·IA·기능명세서를 맡고, 아두이노 마을 모형으로 신호를 직접 측정</li>
+  <li>고장파형 분석·AI 진단 보고서·상세 원인 분석·사건 자동 등록 화면 구현 <a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/4">PR #4</a></li>
+  <li>AI 판단 근거를 4단계 띠·게이지·출처 배지로 시각화하고 성능 검증 페이지 추가 <a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/12">PR #12</a><a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/22">PR #22</a></li>
+  <li>FRTU 고장표시(FI)를 사건 전후 파형으로 교차검증하고, 감지 후 단계별 처리 시간 표시 <a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/14">PR #14</a></li>
+  <li>현장 대응 AI·3D 마을 FRTU 구현, 사건 검토에 2인 최종 승인 단계 추가 <a class="pr" href="https://github.com/jyx-07/gridwitness-frontend/pull/3">PR #3</a><a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/5">PR #5</a></li>
+  <li>한전 배전 정전통계(2016~2025) 공공데이터로 판독 시간 절감 근거를 정리 · 커밋 286건</li>
+  </ul>
+</div>
+<div class="pj">
+  <div class="pj-head"><div class="pj-title">발주콕 — 기업 발주 관리 서비스<span class="award-badge">연합 해커톤 최우수상</span></div><div class="pj-meta">PM · 2026.11</div></div>
+  <div class="pj-desc">전국 소프트웨어마이스터고 연합 해커톤에서 기업의 발주 업무를 돕는 서비스를 만들어 최우수상을 받았습니다. 팀장이자 PM으로 기능 설계를 맡았고, 프론트엔드와 인프라도 함께 구현했습니다.</div>
+  <div class="pj-stack">TypeScript · MSW · GitHub Actions · Terraform · Docker Compose · Caddy</div>
+  <ul>
+  <li>팀장이자 PM으로 서비스 기능 설계를 도맡아 팀의 개발 범위와 방향을 정리</li>
+  <li>3D 창고 화면, 환율 급등 알림, 표 보기 필터·정렬 구현 <a class="pr" href="https://github.com/Block-Blaast/BJKFE/pull/7">PR #7</a><a class="pr" href="https://github.com/Block-Blaast/BJKFE/pull/9">PR #9</a></li>
+  <li>로그인·채팅 AI·외부 요인·발주 검토 화면을 목업에서 실제 백엔드로 연결 <a class="pr" href="https://github.com/Block-Blaast/BJKFE/pull/12">PR #12</a></li>
+  <li>프론트엔드와 AI 백엔드에 CI/CD를 구성해 main 머지 시 대회 서버로 자동 배포 <a class="pr" href="https://github.com/Block-Blaast/BJKFE/pull/3">PR #3</a><a class="pr" href="https://github.com/Block-Blaast/BJK-AI-BE/pull/76">PR #76</a></li>
+  <li>Terraform으로 AWS 기본 환경을 만들고, 팀 서버를 Docker Compose로 배포 <a class="pr" href="https://github.com/Block-Blaast/BJK-Cloud/pull/1">PR #1</a><a class="pr" href="https://github.com/Block-Blaast/BJK-Cloud/pull/2">PR #2</a></li>
+  <li>Compose 네트워크를 분리하고, Caddy로 자동 스캔봇 경로를 403 차단 <a class="pr" href="https://github.com/Block-Blaast/BJK-Cloud/pull/10">PR #10</a><a class="pr" href="https://github.com/Block-Blaast/BJK-Cloud/pull/11">PR #11</a></li>
+  </ul>
+</div>
+<div class="pj">
+  <div class="pj-head"><div class="pj-title">COWORK — 협업 관리 플랫폼</div><div class="pj-meta">DevOps · 2026.07 — 2026.10</div></div>
+  <div class="pj-desc">팀·채널·채팅·음성·프로젝트 관리를 제공하는 협업 플랫폼입니다. 마이크로서비스 13개의 배포 전체를 맡아 학교 서버에서 운영했습니다.</div>
+  <div class="pj-stack">GitHub Actions · Docker Compose · Vault · Eureka · Spring Cloud Config · LiveKit</div>
+  <ul>
+  <li>파일럿 2개 서비스로 CD를 먼저 검증한 뒤 13개 서비스 전체로 확대 <a class="pr" href="https://github.com/team-cowork/cowork-server/pull/317">PR #317</a><a class="pr" href="https://github.com/team-cowork/cowork-server/pull/352">PR #352</a><a class="pr" href="https://github.com/team-cowork/cowork-server/pull/363">PR #363</a></li>
+  <li>서버에서 손으로 고치던 배포 스크립트를 저장소로 옮겨 커밋만으로 배포 완료 <a class="pr" href="https://github.com/team-cowork/cowork-server/pull/352">PR #352</a></li>
+  <li>실행 중인 컨테이너 설정을 확인하며 운영 환경의 잘못된 하드코딩 주소 수정 <a class="pr" href="https://github.com/team-cowork/cowork-server/pull/363">PR #363</a></li>
+  <li>Vault 영속성·TLS를 설정하고, 배포 비밀값을 서비스별 운영 환경 Secret으로 분리 <a class="pr" href="https://github.com/team-cowork/cowork-server/pull/357">PR #357</a><a class="pr" href="https://github.com/team-cowork/cowork-server/pull/356">PR #356</a></li>
+  <li>배포 실패 진단 기록과 롤백 대기를 개선하고 상용 배포 오류 수정 <a class="pr" href="https://github.com/team-cowork/cowork-server/pull/450">PR #450</a><a class="pr" href="https://github.com/team-cowork/cowork-server/pull/369">PR #369</a></li>
+  </ul>
+</div>
+  <div class="footer"><span>박채은 — PM</span><span>03 / 04</span></div>
+</div>
+<div class="page">
+<div class="section" style="margin-top:0"><div class="sec-title">기타 프로젝트 <span>OTHER PROJECTS</span></div>
+  <div class="etc-row"><div class="per">2025.12</div><div><div class="t">STORY — 블로그·포트폴리오 공유 서비스<span class="award-badge">아이디어 페스티벌 대상</span></div><div class="d">DevOps · 프론트엔드(pnpm)와 백엔드의 GitHub Actions CI 워크플로를 구성하고 Docker 배포 설정 정리</div></div></div>
+  <div class="etc-row"><div class="per">2026.05</div><div><div class="t">5·18 해커톤 — 허위정보 판별 서비스<span class="award-badge">대상</span></div><div class="d">PM · 5·18 당시 상황을 바탕으로 허위 기사를 판별하는 서비스의 아이디어 기획, 팀 일정 관리, 발표</div></div></div>
+  <div class="etc-row"><div class="per">2026.05 — 2026.10</div><div><div class="t">NEUROTRACE — 일본 국제교류 공동 연구</div><div class="d">개발 · 왕지네 빛 회피 실험 데이터를 시각화하는 한·일 2개 언어 웹 대시보드 개발, 일본 현지 방문 논의</div></div></div>
+  <div class="etc-row"><div class="per">2026.07 — 2026.08</div><div><div class="t">GIF — 아이디어 페스티벌 통합 관리 서비스<span class="award-badge">DevFest 우수상</span></div><div class="d">DevOps · CI/CD 파이프라인을 운영 구성에 맞게 재구성하고 학교 서버에 배포, 운영 중 네트워크 타임아웃과 업로드 파일 유실 해결</div></div></div>
+  <div class="etc-row"><div class="per">2026.08</div><div><div class="t">AI·SW 고교 챌린지 — 농깨비<span class="award-badge">창의상</span></div><div class="d">기획 · 디자인 · 고령 농업인의 작업 부담과 열사병을 줄이는 스마트팜 서비스 전체 기획과 디자인, 코엑스 전시</div></div></div>
+  <div class="etc-row"><div class="per">2026.11</div><div><div class="t">달빛연합 SW융합 해커톤 — 구조판<span class="award-badge">융합상</span></div><div class="d">PM · 기획 팀장 · 화재 위치 반대편으로 비상 화살표를 돌려 대피를 안내하는 IoT 작품 기획과 하드웨어 제작</div></div></div>
+  <div class="etc-row"><div class="per">2026</div><div><div class="t">시민화폐 광산 — 광산구청 외주 앱</div><div class="d">DevOps · 지역화폐로 중고거래를 결제하는 앱의 유지보수와 Grafana·Loki 모니터링 구축</div></div></div>
+</div>
+<div style="margin-top:14px"><div class="sec-title">경력 · 학력 <span>CAREER</span></div>
+    <div class="career-row"><div class="per">2025.03 — 재학 중</div><div><div class="org">광주소프트웨어마이스터고</div><div class="role">전교 부회장 · 학생회 전공부 차장</div></div></div>
+    <div class="career-row"><div class="per">2026.03 — 현재</div><div><div class="org">학교기업 (교육청 외주 동아리)</div><div class="role">DevOps Part Leader · 광탈페 DevOps 담당</div></div></div>
+</div>
+<div class="section" style="margin-top:28px">
+    <div class="section-title">수상 <span>AWARDS</span></div>
+    <div class="awards">
+      <div><span class="year">2026</span>5·18 해커톤 <b>대상</b></div>
+      <div><span class="year">2025</span>아이디어 페스티벌 <b>대상</b></div>
+      <div><span class="year">2026</span>전국 소프트웨어마이스터고 연합 해커톤 <b>최우수상</b></div>
+      <div><span class="year">2025</span>C 언어 프로젝트 <b>동상</b></div>
+      <div><span class="year">2026</span>달빛연합 SW융합 해커톤 <b>융합상</b></div>
+      <div><span class="year">2025</span>GSM 역량 대회 <b>5등</b></div>
+      <div><span class="year">2026</span>한전KDN 대회 <b>장려상</b></div>
+      <div><span class="year">2026</span>AI·SW 고교 챌린지 <b>창의상</b></div>
+      <div><span class="year">2026</span>DevFest <b>우수상</b></div>
+      <div><span class="year">2026</span>역량인증대회 <b>우수상</b></div>
+      
+      <div><span class="year">2026</span>서울특별시의회 의장상 <b>동상</b></div>
+      <div><span class="year">2026</span>효행 부문 <b>모범상</b></div>
+    </div>
+  </div>
+
+    <div class="footer"><span>박채은 — PM</span><span>04 / 04</span></div>
+</div>
+
+</body>
+</html>
