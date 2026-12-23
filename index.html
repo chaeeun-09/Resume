@@ -91,6 +91,7 @@
   </div>
 
   <div class="contact">
+    <div><b>학력</b>광주소프트웨어마이스터고 재학</div>
     <div><b>이메일</b>s25026@gsm.hs.kr</div>
     <div><b>GITHUB</b><a href="https://github.com/chaeeun-09" style="color:inherit">chaeeun-09</a></div>
     <div><b>LINKEDIN</b>chaeeun-09</div>
@@ -141,56 +142,57 @@
 
 <div class="page">
 <div class="pj">
-  <div class="pj-head"><div class="pj-title">광탈페 — 광주학생탈렌트페스티벌 좌석 예약·심사 서비스</div><div class="pj-meta">DevOps · 2026.03 — 현재</div></div>
+  <div class="pj-head"><div class="pj-title">광탈페 — 광주학생탈렌트페스티벌 예약·심사 서비스</div><div class="pj-meta">DevOps · 5명 · 2026.03 — 현재</div></div>
   <div class="pj-desc">2026 光탈페 좌석 예약·심사 웹 서비스입니다. 전남광주통합특별시교육청·광주교육대학교·광주고등학생의회와 함께 2026.09.05 본선을 운영하며 인프라 구축과 배포를 맡았습니다.</div>
   <div class="pj-stack">AWS (VPC, ALB, ECS Fargate, WAF, ElastiCache, Lambda, EventBridge) · Terraform · tfsec · GitHub Actions · Grafana · Prometheus · Cloudflare</div>
   <ul>
+  <li>본선 당일 심사위원 필기 저장이 403으로 실패하던 원인을 WAF 본문 8KB 제한으로 찾아 해결하고, 서버 저장 한도를 4MB → 20MB로 올려 env로 조정 가능하게 변경<a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/7">PR #7</a><a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-Server-V2/pull/254">PR #254</a></li>
+  <li>예매 오픈 때 몰리는 트래픽에 대비해 WAF·ElastiCache Redis·ECS 오토스케일링(CPU 50%, 1~6개)을 적용, DAU 3,000명 이상·누적 트래픽 73,000건 이상을 안정적으로 처리<a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/6">PR #6</a></li>
+  <li>본인 인증 SMS 발송을 비동기로 바꿔 응답 시간 829ms → 42ms (94.9% 단축)</li>
   <li>Terraform으로 AWS 인프라 전체를 코드화: VPC·퍼블릭/프라이빗 서브넷, ALB HTTPS·ACM, ECS Fargate, NAT·Bastion, ECR·S3·Route53 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/1">PR #1</a></li>
   <li>tfsec 워크플로를 붙여 인프라 변경 PR마다 보안 스캔이 자동으로 돌도록 구성 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/1">PR #1</a></li>
-  <li>티켓 예매 트래픽에 대비해 WAF·ElastiCache Redis·ECS 오토스케일링(CPU 50%, 1~6개)을 적용하고 terraform import로 운영 리소스를 교체 없이 편입 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/6">PR #6</a></li>
-  <li>본선 당일 심사위원 필기 저장이 403으로 실패하던 원인을 WAF 본문 8KB 제한으로 찾아 해결하고, 서버 저장 한도를 4MB → 20MB로 올려 env로 조정 가능하게 변경 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/7">PR #7</a><a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-Server-V2/pull/254">PR #254</a></li>
   <li>CD를 ECR → ECS 배포로 전환하고 환경변수는 Secrets Manager로 주입 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-Server-V2/pull/158">PR #158</a></li>
   <li>Grafana·Prometheus 모니터링과 dev 환경 CD 파이프라인 구축 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-Server-V2/pull/143">PR #143</a></li>
   <li>HTTPS 접속 장애 시 Cloudflare를 활용해 접속 경로를 처리</li>
-  <li>DAU 3,000명 이상, 누적 트래픽 73,000건 이상을 처리하며 행사 서비스를 안정적으로 운영</li>
-  <li>SMS 인증을 비동기로 개선해 응답 시간 829ms → 42ms (94.9% 단축)</li>
   <li>S3에서 Cloudflare R2로 스토리지를 전환하고 기존 영상 457MB를 무손실로 이전</li>
   <li>EventBridge와 Lambda로 Discord 알림을 구성해 이상 상황을 빠르게 공유</li>
   </ul>
 </div>
 
 <div class="pj">
-  <div class="pj-head"><div class="pj-title">Expo — 교육 행사 운영 플랫폼</div><div class="pj-meta">DevOps · 2026.10</div></div>
+  <div class="pj-head"><div class="pj-title">Expo — 교육 행사 운영 플랫폼</div><div class="pj-meta">PM · DevOps · 5명 · 2026.10</div></div>
   <div class="pj-desc">광주광역시교육청에서 외주를 받아 진행한 교육 행사 운영 서비스입니다. 박람회·교사 연수 등에서 복잡한 사전 신청과 현장 참가자 확인 과정을 단순화해, 행사 준비부터 현장 운영까지 체계적으로 관리하도록 돕습니다.</div>
   <div class="pj-stack">GitHub Actions · PM2 · Spring Cloud Gateway · Eureka · Prometheus · Grafana · Loki</div>
   <ul>
+  <li>PM으로 교육청 담당자와 운영 방식을 맞추며 자동 명찰 출력 옆에 수동 출력 경로를 반영, 행사 중 약 1시간 장애 때 수동으로 전환해 명찰 발급을 이어감</li>
+  <li>프론트·백엔드·인프라 중 어디서 난 장애인지 알기 어려울 때 Grafana·Loki 로그로 원인 구간을 좁혀 담당 팀에 근거와 함께 전달 (Prometheus·Grafana는 promtool 검증 후 배포)<a class="pr" href="https://github.com/School-of-Company/Expo-Monitoring/pull/1">PR #1</a></li>
+  <li>10개 서비스 배포에 헬스체크를 넣어 실패 시 이전 릴리스로 자동 롤백되도록 구성 (업로드 → 릴리스 전환 → PM2 재시작 → 헬스체크)<a class="pr" href="https://github.com/School-of-Company/Expo-Monitoring/pull/1">PR #1</a><a class="pr" href="https://github.com/School-of-Company/Expo-Gateway/pull/14">PR #14</a></li>
   <li>2026 미래교육 박람회 운영에서 마이크로서비스 10개를 교육원 서버에 PM2로 배포</li>
-  <li>10개 서비스에 자동 배포 워크플로 추가: 업로드 후 릴리스 전환 → PM2 재시작 → 헬스체크, 실패 시 이전 릴리스로 자동 롤백 <a class="pr" href="https://github.com/School-of-Company/Expo-Monitoring/pull/1">PR #1</a><a class="pr" href="https://github.com/School-of-Company/Expo-Gateway/pull/14">PR #14</a></li>
+  <li>로그아웃 요청이 인증을 건너뛰던 문제를 Gateway 공개 경로를 메서드별 /auth로 좁혀 수정<a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/22">PR #22</a></li>
   <li>새 서버로 이전하며 전 서비스를 main 머지 시에만 배포되도록 일괄 변경 <a class="pr" href="https://github.com/School-of-Company/Expo-Application-Server/pull/42">PR #42</a></li>
-  <li>Gateway 공개 경로를 메서드별 /auth로 좁혀 로그아웃 요청이 인증을 건너뛰던 문제 수정 <a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/22">PR #22</a></li>
   <li>서비스 간 내부 호출 토큰과 JWT 공개키 전달 규약, 발급 스크립트를 정리 <a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/23">PR #23</a><a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/24">PR #24</a></li>
   <li>Gateway 라우팅을 Eureka 서비스 이름에 맞추고 배포 전 테스트 실행 <a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/15">PR #15</a><a class="pr" href="https://github.com/School-of-Company/Expo-Form-Server/pull/46">PR #46</a></li>
-  <li>Prometheus·Grafana를 promtool 검증 후 배포하고, Grafana·Loki 로그로 장애 구간을 찾아 담당 팀에 전달 <a class="pr" href="https://github.com/School-of-Company/Expo-Monitoring/pull/1">PR #1</a></li>
   </ul>
 </div>
   <div class="footer"><span>박채은 — PM</span><span>02 / 04</span></div>
 </div>
 <div class="page">
 <div class="pj">
-  <div class="pj-head"><div class="pj-title">GridWitness — 배전 고장파형 AI 분석<span class="award-badge">한전KDN 장려상</span></div><div class="pj-meta">PM · 2026.10 — 2026.11</div></div>
+  <div class="pj-head"><div class="pj-title">GridWitness — 배전 고장파형 AI 분석<span class="award-badge">한전KDN 장려상</span></div><div class="pj-meta">PM · 3명 · 2026.10 — 2026.11</div></div>
   <div class="pj-desc">한전KDN 대회에서 배전 설비(FRTU)의 고장파형을 AI로 분석하고, 사건 감지부터 원인 분석, 현장 대응, 보고까지 이어지는 웹 서비스를 기획·구현해 장려상을 받았습니다.</div>
   <div class="pj-stack">React · TypeScript · Three.js · AI 분류 모델 · 공공데이터(한전 배전 정전통계) · Arduino</div>
   <ul>
-  <li>PM으로 기능 설계·IA·기능명세서를 맡고, 아두이노 마을 모형으로 신호를 직접 측정</li>
-  <li>고장파형 분석·AI 진단 보고서·상세 원인 분석·사건 자동 등록 화면 구현 <a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/4">PR #4</a></li>
+  <li>PM으로 기능 설계·IA·기능명세서를 맡아, 팀원 간 기능 이해 차이로 밀리던 일정을 명세 구체화와 공동 회의로 바로잡음</li>
+  <li>고장파형 문제를 소프트웨어로만 풀지 않고 아두이노 마을 모형으로 신호를 직접 측정해 분석 근거를 확보</li>
   <li>AI 판단 근거를 4단계 띠·게이지·출처 배지로 시각화하고 성능 검증 페이지 추가 <a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/12">PR #12</a><a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/22">PR #22</a></li>
   <li>FRTU 고장표시(FI)를 사건 전후 파형으로 교차검증하고, 감지 후 단계별 처리 시간 표시 <a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/14">PR #14</a></li>
+  <li>고장파형 분석·AI 진단 보고서·상세 원인 분석·사건 자동 등록 화면 구현 <a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/4">PR #4</a></li>
   <li>현장 대응 AI·3D 마을 FRTU 구현, 사건 검토에 2인 최종 승인 단계 추가 <a class="pr" href="https://github.com/jyx-07/gridwitness-frontend/pull/3">PR #3</a><a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/5">PR #5</a></li>
   <li>한전 배전 정전통계(2016~2025) 공공데이터로 판독 시간 절감 근거를 정리 · 커밋 286건</li>
   </ul>
 </div>
 <div class="pj">
-  <div class="pj-head"><div class="pj-title">발주콕 — 기업 발주 관리 서비스<span class="award-badge">연합 해커톤 최우수상</span></div><div class="pj-meta">PM · 2026.11</div></div>
+  <div class="pj-head"><div class="pj-title">발주콕 — 기업 발주 관리 서비스<span class="award-badge">연합 해커톤 최우수상</span></div><div class="pj-meta">팀장 · PM · 5명 · 2026.11</div></div>
   <div class="pj-desc">전국 소프트웨어마이스터고 연합 해커톤에서 기업의 발주 업무를 돕는 서비스를 만들어 최우수상을 받았습니다. 팀장이자 PM으로 기능 설계를 맡았고, 프론트엔드와 인프라도 함께 구현했습니다.</div>
   <div class="pj-stack">TypeScript · MSW · GitHub Actions · Terraform · Docker Compose · Caddy</div>
   <ul>
