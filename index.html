@@ -75,6 +75,12 @@
   .career-row .role { font-size: 14.5px; color: #444; }
   .sec-title { font-size: 19px; font-weight: 700; border-bottom: 1px solid #ccc; padding-bottom: 4px; margin: 0 0 12px; display: flex; justify-content: space-between; align-items: baseline; }
   .sec-title span { font-size: 10px; color: #999; letter-spacing: 1px; font-weight: 400; }
+  .cap-row { display: grid; grid-template-columns: 34mm 1fr; gap: 8px; padding: 7px 0; border-bottom: 1px solid #eee; font-size: 14px; line-height: 1.6; }
+  .cap-row b { font-size: 14.5px; color: #111; }
+  .cap-row div { color: #333; word-break: keep-all; }
+  .cap-note { font-size: 13.5px; color: #555; margin-top: 8px; line-height: 1.6; word-break: keep-all; }
+  .pj-tags { font-size: 13px; color: #6b6b6b; margin-bottom: 5px; }
+  .ev { color: #2563eb; font-size: 12.5px; text-decoration: underline; margin-left: 5px; white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -87,7 +93,7 @@
       <div class="role">Product Manager · Service Planner</div>
 <div class="intro-block">
       <p class="headline">운영 현장의 물음표를 찾아 개발과 운영을 잇는 PM, 박채은입니다.</p>
-      <p>서비스가 실제로 돌아가는 현장에서 사용자의 불편을 찾고, 해결 방향을 함께 만드는 PM을 목표로 합니다. 광탈페와 Expo에서는 교육청 행사 서비스의 인프라와 배포를 맡아, 운영 중 장애의 원인 구간을 찾아 개발팀에 근거와 함께 연결했습니다. 한전KDN 대회의 GridWitness에서는 PM으로 기능 설계부터 아두이노 측정까지 이끌어 <span class="hl">장려상</span>을 받았고, 발주콕에서는 팀장이자 PM으로 기능 설계를 도맡아 연합 해커톤 <span class="hl">최우수상</span>을 받았습니다.</p>
+      <p>기관 담당자를 직접 만나 요구를 정리하고, 무엇을 먼저 만들지 정하는 PM을 목표로 합니다. 중구청소년센터에서는 <span class="hl">요구사항 42개</span>를 IA와 기능 명세로 연결해 출석 인증을 먼저 개발하도록 우선순위를 정했고, EXPO에서는 기관이 요청한 수동 명찰 출력 경로로 <span class="hl">약 1시간 장애에도 행사를 이어갔습니다</span>. DevOps 경험으로 배포·장애 대응의 제약까지 이해하며 개발팀과 협업합니다.</p>
     </div>
     </div>
     <div class="photo">[ 사진 ]</div>
@@ -101,139 +107,120 @@
     <div><b>포트폴리오</b><a href="https://lowly-lung-e0a.notion.site/3f1ca4d05a7b804f8a4fd71dbf8524c4" style="color:inherit">Notion 포트폴리오</a></div>
   </div>
 
-  <div class="section" style="margin-top:28px">
+  <div class="section" style="margin-top:22px">
+    <div class="section-title">핵심 역량 <span>STRENGTHS</span></div>
+    <div class="cap-row"><b>우선순위 판단</b><div>서비스 목적에 맞춰 무엇을 먼저 만들지 정합니다. 중구청소년센터 출석 인증 우선 개발 · 구조판 4층 → 2층 모형 범위 조정</div></div>
+    <div class="cap-row"><b>이해관계자 조율</b><div>서로 다른 요구와 제약 사이에서 실행 가능한 안을 협의합니다. EXPO 수동 명찰 경로 · 최초 관리자 문제 해결안 3개 · 학생회 공간 이동 합의</div></div>
+    <div class="cap-row"><b>산업 연결</b><div>소프트웨어 밖의 문제를 조사해 업무 맥락에 맞게 풉니다. GridWitness 전력 고장파형·저전압 모형 · 발주콕 3D 창고 흐름 · 농깨비 고령 농업인 관찰</div></div>
+  </div>
+<div class="section" style="margin-top:22px">
     <div class="section-title">활동 · 리더십 <span>ACTIVITY</span></div>
-    <div class="row">
-      <div class="period">2025</div>
-      <div><div class="org">학생회 전공부 차장</div><div class="sub">1학년 학생회 전공부 차장으로 활동</div></div>
-    </div>
-    <div class="row">
-      <div class="period">2026 — 진행 중</div>
-      <div><div class="org">전교 부회장</div><div class="sub">행사 기획과 학생회 운영, 학생과 교직원 사이의 요구 조율</div></div>
+        <div class="row">
+      <div class="period">2025 — 진행 중</div>
+      <div><div class="org">학생회 전공부 차장 → 전교 부회장</div><div class="sub">행사 기획과 학생회 운영, 전공동아리 공간 이동 갈등을 조율해 월요일만 이동을 제한하는 안으로 합의</div></div>
     </div>
     <div class="row">
       <div class="period">2026.06 — 2026.07</div>
-      <div><div class="org">교내 DevFest 개발자의 축제 운영</div><div class="sub">교내 개발자 행사 운영</div></div>
-    </div>
-    <div class="row">
-      <div class="period">2026.07 — 2026.09</div>
-      <div><div class="org">光탈페 예선·본선 운영</div><div class="sub">학생 재능 페스티벌 예선과 본선(2026.09.05) 현장 운영</div></div>
+      <div><div class="org">교내 DevFest 개발자의 축제 운영</div><div class="sub">전년도 설문에서 부스 시간이 남는다는 의견을 보고 골든벨을 추가 기획</div></div>
     </div>
     <div class="row">
       <div class="period">2026.10</div>
-      <div><div class="org">일본 방문 국제교류</div><div class="sub">일본을 직접 방문해 현지 학생과 공동 연구, 지네 관찰과 추가 연구 방법 논의</div></div>
+      <div><div class="org">일본 방문 국제교류</div><div class="sub">현지 학생과 공동 연구, 지네 관찰과 추가 연구 방법 논의</div></div>
     </div>
     <div class="row">
-      <div class="period">2026.11.01</div>
-      <div><div class="org">2026 미래교육박람회 입장안내부스 운영</div><div class="sub">박람회 입장 안내 부스 운영</div></div>
-    </div>
-    <div class="row">
-      <div class="period">2026.12.02</div>
-      <div><div class="org">2026 소프트웨이브 EXPO 부스 운영</div><div class="sub">전시 부스 운영과 방문객 안내</div></div>
+      <div class="period">2026.07 — 2026.12</div>
+      <div><div class="org">행사 현장 운영</div><div class="sub">光탈페 예선·본선(2026.09.05) · 미래교육박람회 입장 안내(11.01) · 소프트웨이브 EXPO 부스(12.02)</div></div>
     </div>
   </div>
 
-<div class="section" style="margin-top:28px">
-    <div class="section-title">기술 스택 <span>STACK</span></div>
-        <div class="stack-row"><b>PLANNING</b><div>기능 흐름 설계 · 정보구조도(IA) · 기능명세서 · 화면 디자인 · 발표 자료</div></div>
-    <div class="stack-row"><b>INFRA</b><div>AWS · 온프레미스 · Docker · PM2 · GitHub Actions · Terraform · Cloudflare</div></div>
-    <div class="stack-row"><b>MONITORING</b><div>Grafana · Prometheus · Loki · Alloy</div></div>
-      </div>
-
-      <div class="footer"><span>박채은 — PM</span><span>01 / 04</span></div>
+  <div class="footer"><span>박채은 — PM</span><span>01 / 04</span></div>
 </div>
-
 <div class="page">
 <div class="pj">
-  <div class="pj-head"><div class="pj-title">광탈페 — 광주학생탈렌트페스티벌 예약·심사 서비스</div><div class="pj-meta">DevOps · 5명 · 2026.03 — 현재</div></div>
-  <div class="pj-desc">2026 光탈페 좌석 예약·심사 웹 서비스입니다. 전남광주통합특별시교육청·광주교육대학교·광주고등학생의회와 함께 2026.09.05 본선을 운영하며 인프라 구축과 배포를 맡았습니다.</div>
-  <div class="pj-stack">AWS (VPC, ALB, ECS Fargate, WAF, ElastiCache, Lambda, EventBridge) · Terraform · tfsec · GitHub Actions · Grafana · Prometheus · Cloudflare</div>
+  <div class="pj-head"><div class="pj-title">중구청소년센터 — 청소년센터 운영 플랫폼</div><div class="pj-meta">서비스 기획 · PM · 2명 · 2026.10 — 진행 중</div></div>
+  <div class="pj-desc">회원가입·공간 예약·출석·실적을 웹·앱·키오스크에서 통합하는 청소년센터 운영 플랫폼입니다. 센터 담당자와 대면 회의로 요구를 정리하고 정책과 화면을 설계했습니다.</div>
+  <div class="pj-tags">요구사항 정의 · IA · 기능 명세 · 정책·예외 설계 · QA · KPI 설계</div>
   <ul>
-  <li>본선 당일 심사위원 필기 저장이 403으로 실패하던 원인을 <span class="kw">WAF</span> 본문 8KB 제한으로 찾아 해결하고, 서버 저장 한도를 <span class="hl">4MB → 20MB</span>로 올려 env로 조정 가능하게 변경<a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/7">PR #7</a><a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-Server-V2/pull/254">PR #254</a></li>
-  <li>예매 오픈 때 몰리는 트래픽에 대비해 <span class="kw">WAF·ElastiCache Redis·ECS 오토스케일링</span>(CPU 50%, <span class="hl">1~6개</span>)을 적용, <span class="hl">DAU 3,000명 이상</span>·누적 트래픽 <span class="hl">73,000건 이상</span>을 안정적으로 처리<a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/6">PR #6</a></li>
-  <li>본인 인증 SMS 발송을 비동기로 바꿔 응답 시간 <span class="hl">829ms → 42ms (94.9% 단축)</span></li>
-  <li>Terraform으로 AWS 인프라 전체를 코드화: VPC·퍼블릭/프라이빗 서브넷, ALB HTTPS·ACM, ECS Fargate, NAT·Bastion, ECR·S3·Route53 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/1">PR #1</a></li>
-  <li>tfsec 워크플로를 붙여 인프라 변경 PR마다 보안 스캔이 자동으로 돌도록 구성 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/1">PR #1</a></li>
-  <li>CD를 ECR → ECS 배포로 전환하고 환경변수는 Secrets Manager로 주입 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-Server-V2/pull/158">PR #158</a></li>
-  <li>Grafana·Prometheus 모니터링과 dev 환경 CD 파이프라인 구축 <a class="pr" href="https://github.com/School-of-Company/Gwangju-talent-festival-Server-V2/pull/143">PR #143</a></li>
-  <li>HTTPS 접속 장애 시 Cloudflare를 활용해 접속 경로를 처리</li>
-  <li>S3에서 Cloudflare R2로 스토리지를 전환하고 기존 영상 <span class="hl">457MB</span>를 무손실로 이전</li>
-  <li>EventBridge와 Lambda로 Discord 알림을 구성해 이상 상황을 빠르게 공유</li>
+  <li>출석·실적 관리가 센터의 핵심 목적이라 기관과 협의해 <span class="hl">출석 인정 구조를 먼저 개발</span>하고, 물품 대여는 핵심 흐름 이후로 미룸</li>
+  <li>회의 내용을 <span class="hl">요구사항 42개 · 협의사항 9개</span>로 정리해 IA와 기능 명세로 연결</li>
+  <li>휴대전화가 없는 청소년도 이용할 수 있도록 <span class="hl">키오스크 가입·회원번호 확인</span> 흐름을 설계</li>
+  <li>2차 대면 회의에서 "홈이 복잡하다"는 피드백을 받아 센터 소식을 줄이고 <span class="hl">이용 기능 중심으로 홈을 재구성</span>, 버튼 출석에 QR 출석 추가를 제안</li>
+  <li>만 14세 미만 보호자 동의·관리자 승인, 예약 중복·이용 제한, 실제 방문 기준 실적 집계 등 예외 정책 정의</li>
+  <li>가입·예약 완료율, 키오스크 등록 성공률 등 <span class="hl">KPI 6개</span>와 이벤트 수집 기준 설계 (출시 후 측정 예정)</li>
+  <li>서버·서버리스 구성의 예상 운영비를 비교하고, 기능마다 요구사항·IA 대조와 예외값 입력으로 QA 진행 중</li>
   </ul>
 </div>
-
 <div class="pj">
-  <div class="pj-head"><div class="pj-title">Expo — 교육 행사 운영 플랫폼</div><div class="pj-meta">PM · DevOps · 5명 · 2026.10</div></div>
-  <div class="pj-desc">광주광역시교육청에서 외주를 받아 진행한 교육 행사 운영 서비스입니다. 박람회·교사 연수 등에서 복잡한 사전 신청과 현장 참가자 확인 과정을 단순화해, 행사 준비부터 현장 운영까지 체계적으로 관리하도록 돕습니다.</div>
-  <div class="pj-stack">GitHub Actions · PM2 · Spring Cloud Gateway · Eureka · Prometheus · Grafana · Loki</div>
+  <div class="pj-head"><div class="pj-title">EXPO — 교육청 행사 신청·입장·명찰 출력 서비스</div><div class="pj-meta">PM · DevOps · 5명 · 2026.10</div></div>
+  <div class="pj-desc">광주광역시교육청 외주로 만든 교육 행사 운영 서비스입니다. 종이 명단 대조와 손글씨 명찰을 사전 신청 → 입장 확인 → 명찰 출력 흐름으로 바꿨습니다.</div>
+  <div class="pj-tags">기관 협의 · 예외 대응 설계 · 이슈 기반 협업 · 배포·모니터링</div>
   <ul>
-  <li>PM으로 교육청 담당자와 운영 방식을 맞추며 자동 명찰 출력 옆에 수동 출력 경로를 반영, 행사 중 <span class="hl">약 1시간 장애</span> 때 수동으로 전환해 <span class="hl">명찰 발급을 이어감</span></li>
-  <li>프론트·백엔드·인프라 중 어디서 난 장애인지 알기 어려울 때 <span class="kw">Grafana·Loki</span> 로그로 원인 구간을 좁혀 담당 팀에 근거와 함께 전달 (Prometheus·Grafana는 promtool 검증 후 배포)<a class="pr" href="https://github.com/School-of-Company/Expo-Monitoring/pull/1">PR #1</a></li>
-  <li><span class="hl">10개 서비스</span> 배포에 헬스체크를 넣어 실패 시 이전 릴리스로 <span class="hl">자동 롤백</span>되도록 구성 (업로드 → 릴리스 전환 → PM2 재시작 → 헬스체크)<a class="pr" href="https://github.com/School-of-Company/Expo-Monitoring/pull/1">PR #1</a><a class="pr" href="https://github.com/School-of-Company/Expo-Gateway/pull/14">PR #14</a></li>
-  <li>2026 미래교육 박람회 운영에서 마이크로서비스 <span class="hl">10개</span>를 교육원 서버에 <span class="kw">PM2</span>로 배포</li>
-  <li>로그아웃 요청이 인증을 건너뛰던 문제를 Gateway 공개 경로를 메서드별 /auth로 좁혀 수정<a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/22">PR #22</a></li>
-  <li>새 서버로 이전하며 전 서비스를 main 머지 시에만 배포되도록 일괄 변경 <a class="pr" href="https://github.com/School-of-Company/Expo-Application-Server/pull/42">PR #42</a></li>
-  <li>서비스 간 내부 호출 토큰과 JWT 공개키 전달 규약, 발급 스크립트를 정리 <a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/23">PR #23</a><a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/24">PR #24</a></li>
-  <li>Gateway 라우팅을 Eureka 서비스 이름에 맞추고 배포 전 테스트 실행 <a class="pr" href="https://github.com/School-of-Company/Expo-Config-Server/pull/15">PR #15</a><a class="pr" href="https://github.com/School-of-Company/Expo-Form-Server/pull/46">PR #46</a></li>
+  <li>담당자가 요청한 수동 명찰 출력을 자동 출력과 함께 반영, 실제 행사에서 <span class="hl">약 1시간 자동 출력이 멈췄을 때 수동으로 전환해 명찰 발급을 이어감</span></li>
+  <li>교육원 서버에서 Docker를 쓸 수 없는 제약을 기관과 협의해 <span class="hl">PM2 배포</span>로 정하고 10개 서비스를 운영 환경에 맞춰 배포</li>
+  <li>새 서버에서 최초 관리자가 승인받을 수 없는 문제를 직접 재현해 <span class="hl">해결안 3개</span>를 제시, 팀원이 첫 안을 구현해 당일 릴리스<a class="ev" href="https://github.com/School-of-Company/Expo-User-Server/issues/74">이슈 #74</a></li>
+  <li>장애가 프론트·백엔드·인프라 중 어디서 났는지 Grafana·Loki 로그로 좁혀 담당 팀에 근거와 함께 전달</li>
+  <li>헬스체크 실패 시 이전 버전으로 <span class="hl">자동 롤백</span>되도록 배포를 구성, 10개 저장소에서 PR 30건 작성(28건 병합)<a class="ev" href="https://github.com/School-of-Company/Expo-Gateway/pull/14">PR #14</a></li>
   </ul>
 </div>
   <div class="footer"><span>박채은 — PM</span><span>02 / 04</span></div>
 </div>
 <div class="page">
 <div class="pj">
-  <div class="pj-head"><div class="pj-title">GridWitness — 배전 고장파형 AI 분석<span class="award-badge">한전KDN 장려상</span></div><div class="pj-meta">PM · 3명 · 2026.10 — 2026.11</div></div>
-  <div class="pj-desc">한전KDN 대회에서 배전 설비(FRTU)의 고장파형을 AI로 분석하고, 사건 감지부터 원인 분석, 현장 대응, 보고까지 이어지는 웹 서비스를 기획·구현해 장려상을 받았습니다.</div>
-  <div class="pj-stack">React · TypeScript · Three.js · AI 분류 모델 · 공공데이터(한전 배전 정전통계) · Arduino</div>
+  <div class="pj-head"><div class="pj-title">GridWitness — 고장파형 AI 분석<span class="award-badge">한전KDN 장려상</span></div><div class="pj-meta">팀장 · PM · 3명 · 2026.10 — 2026.11</div></div>
+  <div class="pj-desc">정전 때 담당자가 직접 해석해야 하는 배전 설비(FRTU)의 고장파형을 AI로 분석하고, 사건 감지부터 원인 분석·현장 대응·보고까지 잇는 웹 서비스입니다.</div>
+  <div class="pj-tags">도메인 조사 · 기능 설계 · IA · 기능명세서 · 발표</div>
   <ul>
-  <li>PM으로 기능 설계·IA·기능명세서를 맡아, 팀원 간 기능 이해 차이로 밀리던 일정을 <span class="hl">명세 구체화와 공동 회의</span>로 바로잡음</li>
-  <li>고장파형 문제를 소프트웨어로만 풀지 않고 <span class="kw">아두이노 마을 모형</span>으로 신호를 직접 측정해 분석 근거를 확보</li>
-  <li>AI 판단 근거를 <span class="hl">4단계</span> 띠·게이지·출처 배지로 시각화하고 성능 검증 페이지 추가 <a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/12">PR #12</a><a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/22">PR #22</a></li>
-  <li>FRTU 고장표시(FI)를 사건 전후 파형으로 교차검증하고, 감지 후 단계별 처리 시간 표시 <a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/14">PR #14</a></li>
-  <li>고장파형 분석·AI 진단 보고서·상세 원인 분석·사건 자동 등록 화면 구현 <a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/4">PR #4</a></li>
-  <li>현장 대응 AI·3D 마을 FRTU 구현, 사건 검토에 2인 최종 승인 단계 추가 <a class="pr" href="https://github.com/jyx-07/gridwitness-frontend/pull/3">PR #3</a><a class="pr" href="https://github.com/parkskin/gridwitness-frontend/pull/5">PR #5</a></li>
-  <li>한전 배전 정전통계(2016~2025) 공공데이터로 판독 시간 절감 근거를 정리 · 커밋 <span class="hl">286건</span></li>
+  <li>FRTU 도메인을 조사해 팀 목표를 <span class="hl">"현장 판단 지원"</span>으로 정렬하고 기능 설계·IA·기능명세서 작성</li>
+  <li>팀원 간 기능 이해 차이로 일정이 밀리자 <span class="hl">명세 구체화와 공동 회의</span>로 바로잡고 스프린트로 진행</li>
+  <li>소프트웨어로만 풀지 않고 <span class="hl">저전압 마을 모형</span>으로 고장 신호를 직접 측정해 분석 근거 확보</li>
+  <li>양손이 바쁜 현장을 고려한 음성 인터페이스와, AI 판단 근거를 4단계 띠·게이지·출처 배지로 보여주는 화면 기획</li>
+  <li>한전 배전 정전통계(2016~2025)로 판독 시간 절감 근거를 정리하고 발표 담당</li>
   </ul>
 </div>
 <div class="pj">
   <div class="pj-head"><div class="pj-title">발주콕 — 기업 발주 관리 서비스<span class="award-badge">연합 해커톤 최우수상</span></div><div class="pj-meta">팀장 · PM · 5명 · 2026.11</div></div>
-  <div class="pj-desc">전국 소프트웨어마이스터고 연합 해커톤에서 기업의 발주 업무를 돕는 서비스를 만들어 최우수상을 받았습니다. 팀장이자 PM으로 기능 설계를 맡았고, 프론트엔드와 인프라도 함께 구현했습니다.</div>
-  <div class="pj-stack">TypeScript · MSW · GitHub Actions · Terraform · Docker Compose · Caddy</div>
+  <div class="pj-desc">전국 소프트웨어마이스터고 연합 해커톤에서 기업의 발주 업무를 돕는 서비스를 만들었습니다.</div>
+  <div class="pj-tags">경쟁 서비스 분석 · 기능 설계 · 화면 흐름 · 프론트엔드</div>
   <ul>
-  <li>팀장이자 PM으로 서비스 <span class="hl">기능 설계를 도맡아</span> 팀의 개발 범위와 방향을 정리</li>
-  <li>3D 창고 화면, 환율 급등 알림, 표 보기 필터·정렬 구현 <a class="pr" href="https://github.com/Block-Blaast/BJKFE/pull/7">PR #7</a><a class="pr" href="https://github.com/Block-Blaast/BJKFE/pull/9">PR #9</a></li>
-  <li>로그인·채팅 AI·외부 요인·발주 검토 화면을 목업에서 실제 백엔드로 연결 <a class="pr" href="https://github.com/Block-Blaast/BJKFE/pull/12">PR #12</a></li>
-  <li>프론트엔드와 AI 백엔드에 CI/CD를 구성해 main 머지 시 대회 서버로 자동 배포 <a class="pr" href="https://github.com/Block-Blaast/BJKFE/pull/3">PR #3</a><a class="pr" href="https://github.com/Block-Blaast/BJK-AI-BE/pull/76">PR #76</a></li>
-  <li>Terraform으로 AWS 기본 환경을 만들고, 팀 서버를 Docker Compose로 배포 <a class="pr" href="https://github.com/Block-Blaast/BJK-Cloud/pull/1">PR #1</a><a class="pr" href="https://github.com/Block-Blaast/BJK-Cloud/pull/2">PR #2</a></li>
-  <li>Compose 네트워크를 분리하고, <span class="kw">Caddy</span>로 자동 스캔봇 경로를 403 차단 <a class="pr" href="https://github.com/Block-Blaast/BJK-Cloud/pull/10">PR #10</a><a class="pr" href="https://github.com/Block-Blaast/BJK-Cloud/pull/11">PR #11</a></li>
+  <li>기존 발주 관리 서비스가 대시보드 메뉴를 여러 개로 나눈 구조를 확인하고, <span class="hl">3D 창고 화면 하나에서 재고 확인부터 발주까지</span> 이어지는 흐름으로 설계</li>
+  <li>환율 급등 같은 외부 요인을 반영한 <span class="hl">AI 발주 추천</span>과 알림 기능 기획</li>
+  <li>팀장이자 PM으로 기능 설계를 도맡아 개발 범위를 정리하고, 프론트엔드와 자동 배포도 직접 구현</li>
   </ul>
 </div>
 <div class="pj">
-  <div class="pj-head"><div class="pj-title">COWORK — 협업 관리 플랫폼</div><div class="pj-meta">DevOps · 2026.07 — 2026.10</div></div>
-  <div class="pj-desc">팀·채널·채팅·음성·프로젝트 관리를 제공하는 협업 플랫폼입니다. 마이크로서비스 13개의 배포 전체를 맡아 학교 서버에서 운영했습니다.</div>
-  <div class="pj-stack">GitHub Actions · Docker Compose · Vault · Eureka · Spring Cloud Config · LiveKit</div>
+  <div class="pj-head"><div class="pj-title">光탈페 — 학생 탤런트 페스티벌 신청·예매·심사 서비스</div><div class="pj-meta">DevOps · 5명 · 2026.03 — 현재</div></div>
+  <div class="pj-desc">전남광주통합특별시교육청·광주교육대학교·광주고등학생의회와 함께 2026.09.05 본선을 운영한 서비스입니다. 행사 운영 리스크 관리를 맡았습니다.</div>
+  <div class="pj-tags">운영 리스크 관리 · 이용자 문의 대응 · 인프라·모니터링</div>
   <ul>
-  <li>파일럿 2개 서비스로 CD를 먼저 검증한 뒤 <span class="hl">13개 서비스 전체</span>로 확대 <a class="pr" href="https://github.com/team-cowork/cowork-server/pull/317">PR #317</a><a class="pr" href="https://github.com/team-cowork/cowork-server/pull/352">PR #352</a><a class="pr" href="https://github.com/team-cowork/cowork-server/pull/363">PR #363</a></li>
-  <li>서버에서 손으로 고치던 배포 스크립트를 저장소로 옮겨 <span class="hl">커밋만으로 배포</span> 완료 <a class="pr" href="https://github.com/team-cowork/cowork-server/pull/352">PR #352</a></li>
-  <li>실행 중인 컨테이너 설정을 확인하며 운영 환경의 잘못된 하드코딩 주소 수정 <a class="pr" href="https://github.com/team-cowork/cowork-server/pull/363">PR #363</a></li>
-  <li>Vault 영속성·TLS를 설정하고, 배포 비밀값을 서비스별 운영 환경 Secret으로 분리 <a class="pr" href="https://github.com/team-cowork/cowork-server/pull/357">PR #357</a><a class="pr" href="https://github.com/team-cowork/cowork-server/pull/356">PR #356</a></li>
-  <li>배포 실패 진단 기록과 롤백 대기를 개선하고 상용 배포 오류 수정 <a class="pr" href="https://github.com/team-cowork/cowork-server/pull/450">PR #450</a><a class="pr" href="https://github.com/team-cowork/cowork-server/pull/369">PR #369</a></li>
+  <li>2025년 트래픽에서 예매 시점에 부하가 몰리는 패턴을 찾아, 평소 비용은 낮추고 <span class="hl">예매 때만 1~6개로 자동 확장</span>하도록 구성<a class="ev" href="https://github.com/School-of-Company/Gwangju-talent-festival-DevOps/pull/6">PR #6</a></li>
+  <li>본선 당일 심사위원 필기 저장 실패를 앱 저장 제한과 요청 차단으로 나눠 분석, 저장 허용량 <span class="hl">4MB → 20MB</span> 확대 (테스트 8/8 통과)<a class="ev" href="https://github.com/School-of-Company/Gwangju-talent-festival-Server-V2/pull/254">PR #254</a></li>
+  <li>"전화번호당 1석" 문의를 연령·유형별로 기록하고, 무료 좌석 독점 방지라는 정책 이유를 안내</li>
+  <li>개발·운영 배포를 분리하고 자동 배포와 모니터링 구축, PR 32건 작성(30건 병합)</li>
   </ul>
 </div>
+<div class="section" style="margin-top:6px">
+    <div class="section-title">보유 역량 <span>SKILLS</span></div>
+    <div class="stack-row"><b>기획</b><div>요구사항 정의 · 정보구조도(IA) · 기능명세 · 정책·예외 설계 · 화면 설계 · QA · KPI·이벤트 설계</div></div>
+    <div class="stack-row"><b>협업</b><div>기관 담당자 협의 · 우선순위 결정 · 이슈 기반 개발 협업 · 스프린트 운영 · 발표</div></div>
+    <div class="stack-row"><b>기술 이해</b><div>AWS · 온프레미스 · Docker · PM2 · GitHub Actions · Terraform · Grafana · Prometheus · Loki</div></div>
+  </div>
   <div class="footer"><span>박채은 — PM</span><span>03 / 04</span></div>
 </div>
 <div class="page">
 <div class="section" style="margin-top:0"><div class="sec-title">기타 프로젝트 <span>OTHER PROJECTS</span></div>
-  <div class="etc-row"><div class="per">2025.12</div><div><div class="t">STORY — 블로그·포트폴리오 공유 서비스<span class="award-badge">아이디어 페스티벌 대상</span></div><div class="d">DevOps · 프론트엔드(pnpm)와 백엔드의 GitHub Actions CI 워크플로를 구성하고 Docker 배포 설정 정리</div></div></div>
-  <div class="etc-row"><div class="per">2026.05</div><div><div class="t">5·18 해커톤 — 허위정보 판별 서비스<span class="award-badge">대상</span></div><div class="d">PM · 5·18 당시 상황을 바탕으로 허위 기사를 판별하는 서비스의 아이디어 기획, 팀 일정 관리, 발표</div></div></div>
-  <div class="etc-row"><div class="per">2026.05 — 2026.10</div><div><div class="t">NEUROTRACE — 일본 국제교류 공동 연구</div><div class="d">개발 · 왕지네 빛 회피 실험 데이터를 시각화하는 한·일 2개 언어 웹 대시보드 개발, 일본 현지 방문 논의</div></div></div>
-  <div class="etc-row"><div class="per">2026.07 — 2026.08</div><div><div class="t">GIF — 아이디어 페스티벌 통합 관리 서비스<span class="award-badge">DevFest 우수상</span></div><div class="d">DevOps · CI/CD 파이프라인을 운영 구성에 맞게 재구성하고 학교 서버에 배포, 운영 중 네트워크 타임아웃과 업로드 파일 유실 해결</div></div></div>
-  <div class="etc-row"><div class="per">2026.08</div><div><div class="t">AI·SW 고교 챌린지 — 농깨비<span class="award-badge">창의상</span></div><div class="d">기획 · 디자인 · 고령 농업인의 작업 부담과 열사병을 줄이는 스마트팜 서비스 전체 기획과 디자인, 코엑스 전시</div></div></div>
-  <div class="etc-row"><div class="per">2026.11</div><div><div class="t">달빛연합 SW융합 해커톤 — 구조판<span class="award-badge">융합상</span></div><div class="d">PM · 기획 팀장 · 화재 위치 반대편으로 비상 화살표를 돌려 대피를 안내하는 IoT 작품 기획과 하드웨어 제작</div></div></div>
-  <div class="etc-row"><div class="per">2026</div><div><div class="t">시민화폐 광산 — 광산구청 외주 앱</div><div class="d">DevOps · 지역화폐로 중고거래를 결제하는 앱의 유지보수와 Grafana·Loki 모니터링 구축</div></div></div>
+  <div class="etc-row"><div class="per">2025.12</div><div><div class="t">STORY — AI 포트폴리오 평가·피드백 서비스<span class="award-badge">아이디어 페스티벌 대상</span></div><div class="d">DevOps · 프론트엔드와 백엔드의 CI 워크플로 구성, Docker 배포 설정</div></div></div>
+  <div class="etc-row"><div class="per">2026.05</div><div><div class="t">5·18 해커톤 — ARCHIVE_1980<span class="award-badge">대상</span></div><div class="d">PM · 기록 왜곡을 체험으로 이해하는 교육 웹의 아이디어 기획, 팀 일정 관리, 발표</div></div></div>
+  <div class="etc-row"><div class="per">2026.05 — 2026.10</div><div><div class="t">NEUROTRACE — 한·일 공동 연구</div><div class="d">개발 · 왕지네 빛 회피 실험 영상을 YOLO로 분석하고 한·일 2개 언어 웹으로 시각화, 일본 현지 방문</div></div></div>
+  <div class="etc-row"><div class="per">2026.07 — 2026.08</div><div><div class="t">GIF — 아이디어 페스티벌 통합 관리 서비스<span class="award-badge">DevFest 우수상</span></div><div class="d">DevOps · CI/CD 재구성과 학교 서버 배포, 운영 중 타임아웃·업로드 유실 해결</div></div></div>
+  <div class="etc-row"><div class="per">2026.07 — 2026.10</div><div><div class="t">COWORK — 협업 관리 플랫폼</div><div class="d">DevOps · 마이크로서비스 13개의 자동 배포와 비밀값(Vault) 관리</div></div></div>
+  <div class="etc-row"><div class="per">2026.08</div><div><div class="t">AI·SW 고교 챌린지 — 농깨비<span class="award-badge">창의상</span></div><div class="d">기획 · 디자인 · 할머니의 사용 모습을 관찰해 번호 메뉴·큰 글자·넓은 터치 영역으로 설계, 코엑스 전시</div></div></div>
+  <div class="etc-row"><div class="per">2026.11</div><div><div class="t">달빛연합 SW융합 해커톤 — 구조판<span class="award-badge">융합상</span></div><div class="d">PM · 기획 팀장 · 하루 안에 완성하려 4층 → 2층 모형, 센서 4개 → 2개로 범위를 줄여 대피 안내에 집중</div></div></div>
+  <div class="etc-row"><div class="per">2026</div><div><div class="t">시민화폐 광산 — 광산구청 외주 앱</div><div class="d">DevOps · 지역화폐 중고거래 앱의 유지보수와 Grafana·Loki 모니터링 구축</div></div></div>
+  <div class="etc-row"><div class="per">진행 중</div><div><div class="t">RUSH — 학교 체육대회·리그 관리 서비스</div><div class="d">기획 · 예선에 늘 같은 학생만 참여하는 문제에서 출발, 라이브 응원·포인트와 학교별 기능 ON/OFF 설계</div></div></div>
 </div>
 <div style="margin-top:14px"><div class="sec-title">경력 · 학력 <span>CAREER</span></div>
     <div class="career-row"><div class="per">2025.03 — 재학 중</div><div><div class="org">광주소프트웨어마이스터고</div><div class="role">전교 부회장 · 학생회 전공부 차장</div></div></div>
-    <div class="career-row"><div class="per">2026.03 — 현재</div><div><div class="org">학교기업 (교육청 외주 동아리)</div><div class="role">DevOps Part Leader · 광탈페 DevOps 담당</div></div></div>
+    <div class="career-row"><div class="per">2026.03 — 현재</div><div><div class="org">학교기업 (교육청 외주 동아리)</div><div class="role">DevOps Part Leader · 光탈페·EXPO 외주 운영</div></div></div>
 </div>
 <div class="section" style="margin-top:28px">
     <div class="section-title">수상 <span>AWARDS</span></div>
@@ -248,9 +235,7 @@
       <div><span class="year">2026</span>AI·SW 고교 챌린지 <b>창의상</b></div>
       <div><span class="year">2026</span>DevFest <b>우수상</b></div>
       <div><span class="year">2026</span>역량인증대회 <b>우수상</b></div>
-      
       <div><span class="year">2026</span>서울특별시의회 의장상 <b>동상</b></div>
-      <div><span class="year">2026</span>효행 부문 <b>모범상</b></div>
     </div>
   </div>
 
